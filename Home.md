@@ -1,0 +1,1 @@
+Welcome to the about-code-tool wiki!
