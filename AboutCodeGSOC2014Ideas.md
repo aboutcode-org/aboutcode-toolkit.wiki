@@ -15,7 +15,7 @@ All contributions are submitted as git pull requests that enter the ticket strea
 
 ## What to do as a prospective student
 
-We want engage with students that are interested in open source licensing and want to help making AboutCode a better tool. We hope to gain you as a new long term contributor and that you will contribute interesting and new features.
+We want to engage students that are interested in open source licensing in helping making AboutCode a better tool. We hope to gain you as a new long term contributor and that you will contribute interesting and new features.
 
 You need to grok Python primarily or one language for which there is a project (Ruby, Java, JavaScript, etc) and have an interest in open source licensing and related compliance. The codebase is not huge but the domain is not simple and requires attention to details.
 We are serious about quality and tested code.
@@ -32,7 +32,7 @@ Check our list of projects ideas or submit new ideas to the list for considerati
 
 ### Redistribution Generation
 
-The goal of this project would be to implement source code redistribution. Given a codebase with ABOUT files, and a list of deployed open source component, the tool should find all the relevant source code archives and assemble them in a redistributable package, as well as generating documentation on the content of the archive based on the ABOUT files. As an extra the tool could verify that each archive can be built allright in isolation.
+The goal of this project would be to implement source code redistribution. Given a codebase with ABOUT files, and a list of deployed open source component, the tool should find all the relevant source code archives and assemble them in a redistributable package, as well as generating documentation on the content of the archive based on the ABOUT files. As an extra, the tool could verify that each archive can be built alright in isolation.
 
 
 ### AboutCode for Java (in Java, Groovy or Scala)
