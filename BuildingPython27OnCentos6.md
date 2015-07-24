@@ -24,7 +24,7 @@ Then build and install this way:
 ```
 tar -xf Python-2.7.10.tgz
 cd Python-2.7.10
-./configure --prefix=/usr/local
+./configure --prefix=/usr/local --enable-shared --enable-unicode=ucs4
 make
 sudo make altinstall
 ```
