@@ -1,13 +1,13 @@
 AboutCode is a simple idea to keep software provenance data close to the code.
 
-The AboutCode tool and ABOUT files provide a simple way to document the provenance (origin and license) and other important or interesting information about third-party software components that you use in your project.
+The AboutCode Toolkit and ABOUT files provide a simple way to document the provenance (origin and license) and other important or interesting information about third-party software components that you use in your project.
 
 The tools are command line based utilities written in Python, released under Apache 2.0.
 
 # Who are we?
 
-The AboutCode project is sponsored by nexB. We are the creators of DejaCode (http://www.dejacode.com/) which provides a central business system for software component tracking and reporting.
+The AboutCode project is sponsored by nexB. Our mission is to provide the tools and services that enable and accelerate component-based software development. Reusing software components is essential for the efficient delivery of software products and systems in every industry.
 
-Our mission is to provide the tools and services that enable and accelerate component-based software development. Reusing software components is essential for the efficient delivery of software products and systems in every industry.
+We offer professional services to help companies actively identify and manage their software assets, including provenance analysis of open source and other third-party software components. 
 
-We also offer professional services to help companies actively identify and manage their software assets, including provenance analysis of open source and other third-party software components. 
+nexB also offers DejaCode as a software governance solution (commercial SaaS product).
