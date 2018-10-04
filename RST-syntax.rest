@@ -35,11 +35,11 @@ When writing Python, it's a good idea to use the `PEP8 style guide`_.
 
 .. _PEP8 style guide: https://www.python.org/dev/peps/pep-0008/
 
-This link |location_link| in a new window.
+Looks like RST does not enable you to |location_link| in a new window.
 
 .. |location_link| raw:: html
 
-   <a href="http://google.com" target="_blank">opens Google</a>
+   <a href="http://google.com" target="_blank">open Google</a>
 
 Here's an example of a ``code-block`` directive:
 
