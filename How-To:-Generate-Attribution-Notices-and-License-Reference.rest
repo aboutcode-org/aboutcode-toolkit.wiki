@@ -1,1 +1,23 @@
-* work in progress
+Prerequisites
+=============
+
+(Intro)
+
+You need the following applications and files to generate the attribution notices and license reference:
+
+1.  Applications
+
+The latest – or at least a recent – release of AboutCode-Toolkit, which can be downloaded from the |location_link|.
+
+.. |location_link| raw:: html
+
+   <a href="https://github.com/nexB/aboutcode-toolkit/releases" target="_blank">GitHub Releases page</a>
+
+2.  Files
+
+* (To come.)
+
+Process
+=======
+
+(To come.)
