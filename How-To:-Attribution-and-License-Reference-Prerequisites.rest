@@ -47,7 +47,9 @@ Files
 * AboutCode_README.txt – describes the AboutCode files and archives related to the audit
 
     * Link to sample file.
+|
 
+----
 
 
 Related attribution modules
