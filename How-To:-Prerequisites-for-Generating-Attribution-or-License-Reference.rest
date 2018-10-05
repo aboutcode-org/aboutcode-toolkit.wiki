@@ -1,4 +1,4 @@
-(Intro)
+(Intro.  Include where this wiki module fits into the larger process; and note that links to the other attribution modules can be found at the bottom of this page.)
 
 You need the following applications and files to generate the attribution notices and license reference:
 
@@ -47,3 +47,15 @@ Files
     * Link to sample file.
 
 (More to come.)
+
+Related attribution modules
+---------------------------
+
+(Note they can be accessed in any order, as needed, but for ease of reference are listed below in one approach to a workflow.)
+
+* How To: Create CSV files from the BOM
+* How To: Generate the /about_files/ directory
+* How To: Generate the License Reference using about_files.zip as input
+* How To: Generate attribution for the product using about_files.zip as input
+* How To: Generate plain-text attribution
+* How To: Organize your working files
