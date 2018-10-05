@@ -61,4 +61,3 @@ Related attribution modules
 * How To: Generate the License Reference using about_files.zip as input
 * How To: Generate attribution for the product using about_files.zip as input
 * How To: Generate plain-text attribution
-* How To: Organize your working files
