@@ -1,6 +1,10 @@
 The AboutCode Toolkit provides a simple way to document provenance metadata (origin and license) about third-party code you use in your project, enabling you to create the following documentation:
 
-* An ``/about_files/`` directory -- a directory of files, with the same structure as your project's codebase, containing `ABOUT files`_ (a small text file using key/value pairs to display origin and license information) side-by-side with each of the third-party software components you use. 
+* An ``/about_files/`` directory.  This is a directory of files, with the same structure as your project's codebase, containing
+
+    * `ABOUT files`_ (a small text file using key/value pairs to display origin and license information) side-by-side with each of the third-party software components you use and
+    * associated ``.LICENSE`` and ``.NOTICE`` files with the license and notice text for the components. 
+
 * An attribution file in ``.html`` format.
 * An attribution file in ``.txt`` format.
 * A license reference file in ``.html`` format.
