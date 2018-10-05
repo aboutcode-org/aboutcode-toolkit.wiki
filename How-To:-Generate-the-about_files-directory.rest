@@ -9,10 +9,14 @@
 .\about gen --fetch-license 'https://enterprise.dejacode.com/api/v2/licenses/' '<API key>' --mapping-file C:\PRODUCTNAME\about_workfiles\mapping.config --license-notice-text-location=C:\PRODUCTNAME\about_workfiles\ C:\PRODUCTNAME\about_workfiles\PRODUCTNAME.csv C:\PRODUCTNAME\output\
 ```
 
+|
+
 ----
 
+Next: generate attribution and license reference files
+------------------------------------------------------
 
-You're now ready to generate attribution and license reference files.  For guidance, see:
+You're now ready to generate attribution and license reference files.  For guidance, please refer to:
 
 * How To: `Generate the License Reference using about_files.zip as input`_
 
