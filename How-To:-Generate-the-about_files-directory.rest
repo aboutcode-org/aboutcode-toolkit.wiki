@@ -9,6 +9,8 @@
 .\about gen --fetch-license 'https://enterprise.dejacode.com/api/v2/licenses/' '<API key>' --mapping-file C:\PRODUCTNAME\about_workfiles\mapping.config --license-notice-text-location=C:\PRODUCTNAME\about_workfiles\ C:\PRODUCTNAME\about_workfiles\PRODUCTNAME.csv C:\PRODUCTNAME\output\
 ```
 
+* Zip the ``/about_files/`` directory: ``about_files.zip``.
+
 |
 
 ----
