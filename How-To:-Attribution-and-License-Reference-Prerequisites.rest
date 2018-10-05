@@ -1,4 +1,9 @@
-(Intro.  Include where this wiki module fits into the larger process; and note that links to the other attribution modules can be found at the bottom of this page.)
+The AboutCode Toolkit provides a simple way to document provenance metadata (origin and license) about third-party code you use in your project, enabling you to create the following documentation:
+
+* An ``/about_files/`` directory -- a directory of files, with the same structure as your project's codebase, containing ABOUT files (a small text file using key/value pairs to display origin and license information) side-by-side with each of the third-party software components you use. 
+* An attribution file in ``.html`` format.
+* An attribution file in ``.txt`` format.
+* A license reference file in ``.html`` format.
 
 You need the following applications and files to generate the attribution notices and license reference:
 
