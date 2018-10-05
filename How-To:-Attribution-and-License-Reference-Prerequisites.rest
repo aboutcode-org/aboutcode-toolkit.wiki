@@ -5,7 +5,7 @@ You need the following applications and files to generate the attribution notice
 Applications
 ------------
 
-* The latest – or at least a recent – release of AboutCode-Toolkit, which can be downloaded from the |location_link|.
+* The latest (or at least a recent) release of AboutCode-Toolkit -- we recommend `3.1.0` or above -- which can be downloaded from the |location_link|.
 
     * Add link to installation instructions for Windows, Linux and MacOS.
 
