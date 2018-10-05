@@ -12,7 +12,7 @@ Now that you have all of the prerequisites in place (see How To: `Attribution an
 
     * Open the BOM, save as ``PRODUCTNAME.csv``.
 
-* Create a subset of ``PRODUCTNAME.csv`` -- eliminate the rows where ``Attribution Type`` value is null.  Name it ``PRODUCTNAME-attribution.csv``.
+* Create a subset of ``PRODUCTNAME.csv`` -- eliminate the rows where ``Attribution Type`` value is null.  Name it ``PRODUCTNAME-attribution.csv`` -- save it in ``\about_workfiles\``.
 
     * Open ``PRODUCTNAME.csv``, save as ``PRODUCTNAME-attribution.csv``.
 
