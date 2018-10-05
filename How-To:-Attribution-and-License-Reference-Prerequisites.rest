@@ -51,13 +51,24 @@ Files
 Related attribution modules
 ---------------------------
 
-(Note they can be accessed in any order, as needed, but for ease of reference are listed below in one approach to a workflow.)
+The wiki modules listed below address the other main steps in the process of generating attribution and license reference files:
 
 * How To: `Create CSV files from the BOM`_
 
 .. _Create CSV files from the BOM: https://github.com/nexB/aboutcode-toolkit/wiki/How-To:-Create-CSV-files-from-the-BOM
 
-* How To: Generate the about_files directory
-* How To: Generate the License Reference using about_files.zip as input
-* How To: Generate attribution for the product using about_files.zip as input
-* How To: Generate plain-text attribution
+* How To: `Generate the about_files directory`_
+
+.. _Generate the about_files directory: https://github.com/nexB/aboutcode-toolkit/wiki/How-To:-Generate-the-about_files-directory
+
+* How To: `Generate the License Reference using about_files.zip as input`_
+
+.. _Generate the License Reference using about_files.zip as input: https://github.com/nexB/aboutcode-toolkit/wiki/How-To:-Generate-the-License-Reference-using-about_files.zip-as-input
+
+* How To: `Generate attribution for the product using about_files.zip as input`_
+
+.. _Generate attribution for the product using about_files.zip as input: https://github.com/nexB/aboutcode-toolkit/wiki/How-To:-Generate-attribution-for-the-product-using-about_files.zip-as-input
+
+* How To: `Generate plain-text attribution`_
+
+.. _Generate plain-text attribution: https://github.com/nexB/aboutcode-toolkit/wiki/How-To:-Generate-plain-text-attribution
