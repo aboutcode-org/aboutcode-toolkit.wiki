@@ -29,7 +29,7 @@ Files
 
 * An analysis BOM
 
-    * Here or elsewhere, need to provide necessary details, e.g., column names, column order etc.
+    * Here or elsewhere, need to provide necessary details, e.g., column names, column order, which columns need to be populated (e.g., ``about_file``, ``dje_license_key``, ``license_url`` and ``audit_ref_nbr`` -- and ``notice_file`` for any license/notice files added manually) etc.
 
 * ``AboutCode.commands.txt`` – contains an overview of the steps and commands
 
@@ -55,7 +55,7 @@ Files
 
 * All license/notice files you want to refer to in the generated output files that are not available in the DejaCode library
 
-    * Here or elsewhere, explain what this means, e.g., the process pulls values from certain columns etc.
+    * Here or elsewhere, explain what this means, e.g., the process pulls values from certain columns etc. -- mention use of the BOM's ``notice_file`` column.
 
 * ``AboutCode_README.txt`` – describes the AboutCode files and archives related to the audit
 
@@ -72,7 +72,7 @@ C:
 ----about_workfiles
       AboutCode.commands.txt
       AboutCode_README.txt
-      [license files]
+      [license/notice files]
       mapping.config
       template_attribution_PLAIN_TEXT_PRODUCTNAME.html
       template_attribution_PRODUCTNAME.html
@@ -89,7 +89,7 @@ C:
 ----about_workfiles
       AboutCode.commands.txt
       AboutCode_README.txt
-      [license files]
+      [license/notice files]
       mapping.config
       PRODUCTNAME.csv
       PRODUCTNAME-attribution.csv
