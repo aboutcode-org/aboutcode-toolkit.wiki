@@ -27,6 +27,9 @@ Now that you have all of the prerequisites in place (see How To: `Attribution an
 |
 ----
 
+Next: create the ``/about_files/`` directory
+-------------------------------------------
+
 Your next step should be the creation of the ``/about_files/`` directory (see How To: `Generate the about_files directory`_) -- you'll need a zipped version of this directory to generate the attribution and license reference files.  
 
 .. _Generate the about_files directory: https://github.com/nexB/aboutcode-toolkit/wiki/How-To:-Generate-the-about_files-directory
