@@ -53,7 +53,7 @@ Related attribution modules
 
 (Note they can be accessed in any order, as needed, but for ease of reference are listed below in one approach to a workflow.)
 
-* `How To: Create CSV files from the BOM`_
+`How To: Create CSV files from the BOM`_
 
 .. _How To: Create CSV files from the BOM: https://github.com/nexB/aboutcode-toolkit/wiki/How-To:-Create-CSV-files-from-the-BOM
 
