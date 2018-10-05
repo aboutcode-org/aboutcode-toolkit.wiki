@@ -46,7 +46,7 @@ Files
 
     * Link to sample file.
 
-(More to come.)
+
 
 Related attribution modules
 ---------------------------
