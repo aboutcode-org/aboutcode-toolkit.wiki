@@ -31,21 +31,25 @@ Files
 
     * Here or elsewhere, need to provide necessary details, e.g., column names, column order etc.
 
-* AboutCode.commands.txt – contains an overview of the steps and commands
+* ``AboutCode.commands.txt`` – contains an overview of the steps and commands
 
     * Link to other wiki pages with commands.
     * Link to sample file.
 
-* mapping.config – maps the column headers/keys in the .csv input files to the fields needed by AboutCode-Toolkit
+* ``mapping.config`` – maps the column headers/keys in the ``.csv`` input files to the fields needed by AboutCode-Toolkit
 
     * Here or elsewhere, detail or at least highlight the mapping.
     * Link to sample file.
 
-* template_attribution_PRODUCTNAME.html – creates the attribution notice
+* ``template_attribution_PRODUCTNAME.html`` – creates a ``.html`` version of the attribution notice
 
     * Link to sample file.
 
-* template_license_ref_PRODUCTNAME.html – creates the license reference
+* ``template_attribution_PLAIN_TEXT_PRODUCTNAME.html`` – creates a ``.txt`` version of the attribution notice
+
+    * Link to sample file.
+
+* ``template_license_ref_PRODUCTNAME.html`` – creates a ``.html`` version of the license reference
 
     * Link to sample file.
 
@@ -53,9 +57,55 @@ Files
 
     * Here or elsewhere, explain what this means, e.g., the process pulls values from certain columns etc.
 
-* AboutCode_README.txt – describes the AboutCode files and archives related to the audit
+* ``AboutCode_README.txt`` – describes the AboutCode files and archives related to the audit
 
     * Link to sample file.
+
+Sample folder structures
+~~~~~~~~~~~~~~~~~~~~~~~~
+
+An example of a folder structure -- at the start of the process -- containing the necessary starting files:
+
+```
+C:
+--PRODUCTNAME	
+----about_workfiles
+      AboutCode.commands.txt
+      AboutCode_README.txt
+      [license files]
+      mapping.config
+      template_attribution_PLAIN_TEXT_PRODUCTNAME.html
+      template_attribution_PRODUCTNAME.html
+      template_license_ref_PRODUCTNAME.html
+----report
+      BOM.xlsx
+```
+
+And an example at the end of the process:
+
+```
+C:
+--PRODUCTNAME	
+----about_workfiles
+      AboutCode.commands.txt
+      AboutCode_README.txt
+      [license files]
+      mapping.config
+      PRODUCTNAME.csv
+      PRODUCTNAME-attribution.csv
+      template_attribution_PLAIN_TEXT_PRODUCTNAME.html
+      template_attribution_PRODUCTNAME.html
+      template_license_ref_PRODUCTNAME.html
+----output
+      about_files.zip
+      PRODUCTNAME_attribution.html
+      PRODUCTNAME_attribution_PLAIN_TEXT.txt
+      PRODUCTNAME_license_ref.html
+------about_files
+----report
+      BOM.xlsx
+```
+
 |
 
 ----
