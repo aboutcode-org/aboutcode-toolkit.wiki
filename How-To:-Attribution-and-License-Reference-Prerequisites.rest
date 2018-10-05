@@ -7,11 +7,13 @@ Applications
 
 * The latest – or at least a recent – release of AboutCode-Toolkit, which can be downloaded from the |location_link|.
 
+    * Add link to installation instructions for Windows, Linux and MacOS.
+
 .. |location_link| raw:: html
 
    <a href="https://github.com/nexB/aboutcode-toolkit/releases" target="_blank">GitHub Releases page</a>
 
-(Add link to installation instructions for Windows, Linux and MacOS.)
+
 
 Files
 -----
