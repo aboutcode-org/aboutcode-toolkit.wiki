@@ -34,6 +34,7 @@ Files
 * An analysis BOM
 
     * Here or elsewhere, need to provide necessary details, e.g., column names, column order, which columns need to be populated (e.g., ``about_file``, ``dje_license_key``, ``license_url`` and ``audit_ref_nbr`` -- and ``notice_file`` for any license/notice files added manually) etc.
+    * Link to sample ``BOM.xlsx`` file.
 
 * ``AboutCode.commands.txt`` – contains an overview of the steps and commands
 
