@@ -1,5 +1,9 @@
 (Intro.  Note that folder and file names are just suggestions.  Maybe comment about use of Windows path and command syntax in this initial draft, or provide MacOS/Linux equivalents.)
 
+Now that you have all of the prerequisites in place (see How To: `Attribution and License Reference Prerequisites`_), you're ready to convert the BOM into the ``.csv`` files you'll need in the next several steps.  
+
+.. _Attribution and License Reference Prerequisites: https://github.com/nexB/aboutcode-toolkit/wiki/How-To:-Attribution-and-License-Reference-Prerequisites
+
 * If you haven't already done so, download or copy the BOM to a handy location on your device, e.g., ``C:\PRODUCTNAME\report\``.
 
 * Create a work folder, e.g., ``C:\PRODUCTNAME\about_workfiles\``.
@@ -19,3 +23,7 @@
     * Delete the rows where ``Attribution Type`` is null.
 
     * Save and close.
+
+Your next step should be the creation of the ``/about_files/`` directory (see How To: `Generate the about_files directory`_) -- you'll need a zipped version of this directory to generate the attribution and license reference files.  
+
+.. _Generate the about_files directory: https://github.com/nexB/aboutcode-toolkit/wiki/How-To:-Generate-the-about_files-directory
