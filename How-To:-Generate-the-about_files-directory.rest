@@ -11,8 +11,6 @@
 
 ----
 
-Next Steps
-----------
 
 You're now ready to generate attribution and license reference files.  For guidance, see:
 
