@@ -1,1 +1,21 @@
-(To come.)
+(Intro.  Note that folder and file names are just suggestions.  Maybe comment about use of Windows path and command syntax in this initial draft, or provide MacOS/Linux equivalents.)
+
+* If you haven't already done so, download or copy the BOM to a handy location on your device, e.g., ``C:\PRODUCTNAME\report\``.
+
+* Create a work folder, e.g., ``C:\PRODUCTNAME\about_workfiles\``.
+
+* Create an initial CSV from the BOM, name it ``PRODUCTNAME.csv`` -- save it in ``\about_workfiles\``.
+
+    * Open the BOM, save as ``PRODUCTNAME.csv``.
+
+* Create a subset of ``PRODUCTNAME.csv`` -- eliminate the rows where ``Attribution Type`` value is null.  Name it ``PRODUCTNAME-attribution.csv``.
+
+    * Open ``PRODUCTNAME.csv``, save as ``PRODUCTNAME-attribution.csv``.
+
+    * Filter the ``Attribution Type`` column for empty cells.
+
+        * It may be better to sort (rather than filter) when editing and deleting.
+
+    * Delete the rows where ``Attribution Type`` is null.
+
+    * Save and close.
