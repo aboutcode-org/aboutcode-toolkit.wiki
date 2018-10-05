@@ -1,19 +1,49 @@
-Prerequisites
-=============
-
 (Intro)
 
 You need the following applications and files to generate the attribution notices and license reference:
 
-1.  Applications
+Applications
+------------
 
-The latest – or at least a recent – release of AboutCode-Toolkit, which can be downloaded from the |location_link|.
+* The latest – or at least a recent – release of AboutCode-Toolkit, which can be downloaded from the |location_link|.
 
 .. |location_link| raw:: html
 
    <a href="https://github.com/nexB/aboutcode-toolkit/releases" target="_blank">GitHub Releases page</a>
 
-2.  Files
+(Add link to installation instructions for Windows, Linux and MacOS.)
 
-* (To come.)
+Files
+-----
 
+* An analysis BOM
+
+    * Here or elsewhere, need to provide necessary details, e.g., column names, column order etc.
+
+* AboutCode.commands.txt – contains an overview of the steps and commands
+
+    * Link to other wiki pages with commands.
+    * Link to sample file.
+
+* mapping.config – maps the column headers/keys in the .csv input files to the fields needed by AboutCode-Toolkit
+
+    * Here or elsewhere, detail or at least highlight the mapping.
+    * Link to sample file.
+
+* template_attribution_PRODUCTNAME.html – creates the attribution notice
+
+    * Link to sample file.
+
+* template_license_ref_PRODUCTNAME.html – creates the license reference
+
+    * Link to sample file.
+
+* All license/notice files you want to refer to in the generated output files that are not available in the DejaCode library
+
+    * Here or elsewhere, explain what this means, e.g., the process pulls values from certain columns etc.
+
+* AboutCode_README.txt – describes the AboutCode files and archives related to the audit
+
+    * Link to sample file.
+
+(More to come.)
