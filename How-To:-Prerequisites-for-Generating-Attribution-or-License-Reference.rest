@@ -53,11 +53,11 @@ Related attribution modules
 
 (Note they can be accessed in any order, as needed, but for ease of reference are listed below in one approach to a workflow.)
 
-`How To: Create CSV files from the BOM`_
+* How To: `Create CSV files from the BOM`_
 
-.. _How To: Create CSV files from the BOM: https://github.com/nexB/aboutcode-toolkit/wiki/How-To:-Create-CSV-files-from-the-BOM
+.. _Create CSV files from the BOM: https://github.com/nexB/aboutcode-toolkit/wiki/How-To:-Create-CSV-files-from-the-BOM
 
-* How To: Generate the /about_files/ directory
+* How To: Generate the about_files directory
 * How To: Generate the License Reference using about_files.zip as input
 * How To: Generate attribution for the product using about_files.zip as input
 * How To: Generate plain-text attribution
