@@ -1,7 +1,8 @@
 (Intro.)
 
-* This directory will have the same structure as the codebase being analyzed and will contain the appropriate ``.ABOUT`` and ``.LICENSE`` files.
-* Create an output folder, e.g., ``\output\``.
+This directory will have the same structure as the codebase being analyzed and will contain the appropriate ``.ABOUT`` and ``.LICENSE`` files.
+
+* Create an output folder, e.g., ``C:\PRODUCTNAME\output\``.
 * After modifying the paths to conform with your platform and naming conventions, and replacing ``<API key>`` with your DejaCode API key, run this command:
 
 ```
