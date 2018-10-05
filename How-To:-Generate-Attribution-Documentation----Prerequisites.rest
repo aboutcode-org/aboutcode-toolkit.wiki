@@ -17,7 +17,3 @@ The latest – or at least a recent – release of AboutCode-Toolkit, which can 
 
 * (To come.)
 
-Process
-=======
-
-(To come.)
