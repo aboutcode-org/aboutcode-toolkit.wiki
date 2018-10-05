@@ -45,6 +45,10 @@ This is also an `HTML link`_ (to Google) for comparison.
 
 .. _HTML link: https://google.com/
 
+This links to `another wiki page`_.
+
+.. _another wiki page: https://github.com/nexB/aboutcode-toolkit/wiki/How-To:-Prerequisites-for-Generating-Attribution-or-License-Reference
+
 
 Here's an example of a ``code-block`` directive:
 
