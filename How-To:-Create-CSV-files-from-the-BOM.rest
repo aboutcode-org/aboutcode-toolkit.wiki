@@ -24,6 +24,8 @@ Now that you have all of the prerequisites in place (see How To: `Attribution an
 
     * Save and close.
 
+* Link to sample ``PRODUCTNAME.csv`` and ``PRODUCTNAME-attribution.csv``.
+
 |
 ----
 
