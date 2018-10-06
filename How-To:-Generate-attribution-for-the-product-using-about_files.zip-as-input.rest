@@ -6,3 +6,5 @@ The command:
 
 .\about attrib --mapping-file C:\PRODUCTNAME\about_workfiles\mapping.config --inventory C:\PRODUCTNAME\about_workfiles\PRODUCTNAME-attribution.csv --template C:\PRODUCTNAME\about_workfiles\template_attribution_PRODUCTNAME.html C:\PRODUCTNAME\output\about_files.zip C:\PRODUCTNAME\output\PRODUCTNAME_attribution.html
 ```
+
+* Link to sample ``PRODUCTNAME_attribution.html``.
