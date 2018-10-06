@@ -12,6 +12,8 @@ This directory will have the same structure as the codebase being analyzed and w
 
 * Zip the ``/about_files/`` directory: ``about_files.zip``.
 
+* Link to sample ``about_files.zip``.
+
 |
 
 ----
