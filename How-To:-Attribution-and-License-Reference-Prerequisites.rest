@@ -11,7 +11,9 @@ The AboutCode Toolkit provides a simple way to document provenance metadata (ori
 
 .. _About files: https://github.com/nexB/aboutcode-toolkit/blob/develop/SPECIFICATION.rst
 
-You need the following applications and files to generate the attribution notices and license reference:
+|
+
+In order to generate the attribution notices and license reference, you need the following applications and files:
 
 Applications
 ------------
@@ -66,8 +68,12 @@ Files
 
     * Link to sample file.
 
+|
+
+----
+
 Sample folder structures
-~~~~~~~~~~~~~~~~~~~~~~~~
+------------------------
 
 An example of a folder structure -- at the start of the process -- containing the necessary starting files:
 
