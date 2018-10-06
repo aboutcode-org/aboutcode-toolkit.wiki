@@ -1,4 +1,8 @@
-(Intro.)
+Assuming you have all of the prerequisites in place (see How To: `Attribution and License Reference Prerequisites`_) and have converted the BOM into the required ``.csv`` files (see How To: `Create CSV files from the BOM`_), you can generate the ``/about_files/`` directory and zip it into ``about_files.zip``.
+
+.. _Attribution and License Reference Prerequisites: https://github.com/nexB/aboutcode-toolkit/wiki/How-To:-Attribution-and-License-Reference-Prerequisites
+
+.. _Create CSV files from the BOM: https://github.com/nexB/aboutcode-toolkit/wiki/How-To:-Create-CSV-files-from-the-BOM
 
 This directory will have the same structure as the codebase being analyzed and will contain the appropriate ``.ABOUT`` and ``.LICENSE`` files.
 
