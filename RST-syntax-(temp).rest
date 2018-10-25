@@ -59,3 +59,9 @@ Here's an example of a ``code-block`` directive:
 This is *some italicized text*.
 
 This is **some bold text**.
+
+----
+
+See also `this RST cheatsheet`_.
+
+.. _this RST cheatsheet: https://github.com/ralsina/rst-cheatsheet/blob/master/rst-cheatsheet.rst
