@@ -127,9 +127,9 @@ Related attribution modules
 
 The wiki modules listed below address the other main steps in the process of generating attribution and license reference files:
 
-* How To: `Create CSV files from the BOM`_
+* How To: `Create a CSV file from a BOM`_
 
-.. _Create CSV files from the BOM: https://github.com/nexB/aboutcode-toolkit/wiki/How-To:-Create-CSV-files-from-the-BOM
+.. _Create a CSV file from a BOM: https://github.com/nexB/aboutcode-toolkit/wiki/How-To:-Create-a-CSV-file-from-a-BOM
 
 * How To: `Generate the about_files directory`_
 
