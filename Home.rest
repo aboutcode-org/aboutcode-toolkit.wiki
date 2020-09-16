@@ -1,7 +1,3 @@
-The most recent documentation for AboutCode Toolkit is available here: https://aboutcode.readthedocs.io/en/latest/aboutcode-toolkit/index.html
+The most recent documentation for AboutCode Toolkit is available here: 
 
-The tools are command line based utilities written in Python, released under Apache 2.0.
-
-As you can see in the table of contents on the right, we've provided a series of **How To** pages that cover the steps involved in generating attribution and license reference files.  If you're new to the process, we suggest you start with **How To:** `Attribution and License Reference Prerequisites`_.  
-
-.. _Attribution and License Reference Prerequisites: https://github.com/nexB/aboutcode-toolkit/wiki/How-To:-Attribution-and-License-Reference-Prerequisites
+https://aboutcode.readthedocs.io/en/latest/aboutcode-toolkit/index.html
