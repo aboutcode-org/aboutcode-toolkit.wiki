@@ -1,6 +1,4 @@
-AboutCode is a simple idea to keep software provenance data close to the code.
-
-The AboutCode Toolkit and ABOUT files provide a simple way to document the provenance (origin and license) and other important or interesting information about third-party software components that you use in your project.
+The most recent documentation for AboutCode Toolkit is available here: https://aboutcode.readthedocs.io/en/latest/aboutcode-toolkit/index.html
 
 The tools are command line based utilities written in Python, released under Apache 2.0.
 
